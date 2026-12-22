@@ -2,7 +2,7 @@
 
 [MySpeed](https://github.com/gnmyt/MySpeed) runs speed tests on a schedule and keeps the results. This image runs the unchanged code of MySpeed 1.0.9 on a current base.
 
-The official 1.0.9 image dates from May 2024 and runs Alpine 3.19 with Node.js 18, neither of which gets security fixes any more. Here the same app runs on Alpine 3.24 and Node.js 24, with its npm packages brought up to date. The image is rebuilt every week.
+The official 1.0.9 image dates from May 2024 and runs Alpine 3.19 with Node.js 18, neither of which gets security fixes any more. Here the same app runs on a current Alpine and Node.js 24, with its npm packages brought up to date. The image is rebuilt every week.
 
 ## Moving over
 
