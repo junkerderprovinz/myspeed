@@ -1,0 +1,3 @@
+# Alpine drops old package versions, so a pinned one breaks the weekly build.
+ignored:
+  - DL3018
